@@ -1,0 +1,69 @@
+.header{
+background:#000000;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 20px;
+}
+
+.header h2{
+margin:0;
+font-size:22px;
+}
+
+/* Navigation center aligned */
+.nav-center{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:25px;
+flex:1;
+}
+
+.nav-center a{
+color:white;
+text-decoration:none;
+font-size:16px;
+padding:5px 10px;
+transition:0.3s;
+}
+
+.nav-center a:hover{
+text-decoration:underline;
+}
+
+.nav-center button{
+padding:6px 12px;
+border:none;
+border-radius:6px;
+background:#000000;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+.nav-center button:hover{
+background:#08071b;
+}
+
+/* Footer */
+.footer{
+background:#010102;
+color:white;
+text-align:center;
+padding:20px;
+font-size:14px;
+margin-top:40px;
+box-shadow:0 -4px 10px rgba(0,0,0,0.2);
+}
+
+.footer a{
+color:#01000a;
+text-decoration:none;
+margin:0 8px;
+}
+
+.footer a:hover{
+text-decoration:underline;
+}

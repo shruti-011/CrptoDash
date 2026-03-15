@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CryptoDash Pro</title>
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/layout.css">
+<link rel="stylesheet" href="../css/components.css">
+<link rel="stylesheet" href="../css/dashboard.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div id="header"></div>
+
+<main class="dashboard">
+
+<h1>CryptoDash</h1>
+
+<input id="search" placeholder="Search coins...">
+
+<div id="spinner">Loading...</div>
+
+<!-- Coins Grid -->
+<div id="results" class="coins-grid"></div>
+
+<!-- Chart Section -->
+<div id="chartContainer">
+<canvas id="priceChart"></canvas>
+</div>
+
+<!-- Favorites -->
+<section id="favorites">
+<h2>Favorites</h2>
+<ul id="favList"></ul>
+</section>
+
+</main>
+
+<div id="footer"></div>
+
+<script src="../js/loader.js"></script>
+<script type="module" src="../js/dashboard.js"></script>
+</body>
+</html>
