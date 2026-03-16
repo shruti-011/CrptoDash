@@ -14,12 +14,23 @@ padding:20px;
 h1{text-align:center;margin-bottom:20px;}
 
 #search{
-width:100%;
-padding:12px;
-border-radius:8px;
-border:1px solid #ccc;
-margin-bottom:20px;
-font-size:16px;
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+  font-size: 16px;
+  outline: none;
+
+  /* Modern effects */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+
+/* Focus effect */
+#search:focus{
+  border-color: #050608;
+  box-shadow: 0 4px 12px rgba(2, 2, 2, 0.3);
 }
 
 /* Coins Grid */

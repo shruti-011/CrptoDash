@@ -25,7 +25,7 @@ div.innerHTML=`
 <img src="${c.image}" alt="${c.name}">
 <h3>${c.name}</h3>
 <p>$${c.current_price}</p>
-<p>24h: ${c.price_change_percentage_24h.toFixed(2)}%</p>
+<p>24h: ${(c.price_change_percentage_24h || 0).toFixed(2)}%</p>
 <button class="fav-btn" onclick="addFav('${c.id}','${c.name}',event)">★</button>
 `
 div.onclick=()=>showChart(c.id)
