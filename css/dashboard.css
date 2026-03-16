@@ -1,7 +1,7 @@
 body{
 font-family:Arial,sans-serif;
 margin:0;
-background:#fffdfd;
+background:hsl(240, 7%, 97%);
 color:#333;
 }
 
@@ -38,6 +38,7 @@ h1{text-align:center;margin-bottom:20px;}
 display:grid;
 grid-template-columns: repeat(auto-fill,minmax(180px,1fr));
 gap:15px;
+ 
 }
 
 /* Coin Card */
@@ -50,11 +51,13 @@ box-shadow:0 4px 10px rgba(0,0,0,0.08);
 cursor:pointer;
 transition:0.3s;
 position:relative;
+ border-color: #050608;
+  box-shadow: 0 4px 12px rgba(2, 2, 2, 0.3);
 }
 
 .coin:hover{
 transform:translateY(-5px);
-box-shadow:0 8px 18px rgba(0,0,0,0.15);
+box-shadow:0 8px 18px rgba(11, 10, 105, 0.15);
 }
 
 .coin img{
@@ -73,6 +76,7 @@ border:none;
 font-size:20px;
 cursor:pointer;
 color:gold;
+
 }
 
 /* Chart */
@@ -81,7 +85,7 @@ margin-top:30px;
 background:white;
 padding:15px;
 border-radius:15px;
-box-shadow:0 6px 20px rgba(0,0,0,0.12);
+box-shadow:0 6px 20px rgba(11, 7, 70, 0.12);
 display:none;
 }
 
@@ -91,10 +95,14 @@ margin-top:30px;
 background:white;
 padding:15px;
 border-radius:10px;
-box-shadow:0 4px 10px rgba(0,0,0,0.08);
+ border-color: #050608;
+  box-shadow: 0 4px 12px rgba(2, 2, 2, 0.3);
 }
 
-#favList li{padding:6px 0;}
+#favList li
+{padding:6px 0;
+
+}
 
 /* Spinner */
 #spinner{
@@ -102,6 +110,15 @@ text-align:center;
 font-size:18px;
 margin:20px 0;
 display:none;
+box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+.about-section{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+  text-align: center;
+  color:red;
+
 }
 
 /* Dark Mode */

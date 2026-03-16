@@ -54,13 +54,14 @@ color:white;
 text-align:center;
 padding:20px;
 font-size:14px;
-margin-top:40px;
+margin-top:95px;
 box-shadow:0 -4px 10px rgba(0,0,0,0.2);
 }
 
 .footer a{
 color:#01000a;
 text-decoration:none;
+font-size: 20px;
 margin:0 8px;
 }
 
